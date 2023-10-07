@@ -213,7 +213,7 @@ PuTTY is appreciated for its ability to establish secure connections via SSH, en
 In summary, PuTTY is a terminal tool that allows users to remotely connect to other computers, administer them, and interact with them using a command-line interface. It is commonly used in the field of system administration and server management, as well as for troubleshooting and securely accessing remote systems.
 
 
-# FileZilla : [Download](https://filezilla-project.org/) version client 3.65.0 (Download Visual C++ 2019)
+# FileZilla : [Download](https://filezilla-project.org/) version client 3.65.0
 
 FileZilla is a file transfer software that allows users to transfer files between their local computer and a remote server using various transfer protocols, including FTP (File Transfer Protocol), FTPS (Secure FTP), and SFTP (SSH File Transfer Protocol). In simple terms, FileZilla is a tool that facilitates the movement of files between your computer and a remote server, whether it's for downloading files from the server or uploading them to it.
 
@@ -240,3 +240,77 @@ FileZilla provides a user-friendly interface that simplifies setting up connecti
 In summary, FileZilla is an essential tool for file transfer between your local computer and a remote server. It is commonly used by system administrators, web developers, and anyone needing to manage files on remote servers.
 
 
+# VirtualBox : [Download](https://www.virtualbox.org/) version 7.0.10 (Download Visual C++ 2019)
+
+VirtualBox is virtualization software that allows users to create and manage virtual machines on their computer. In simple terms, VirtualBox enables you to simulate and run other operating systems inside your main operating system, as if they were independent computers.
+
+Here's a simplified explanation of what VirtualBox is used for:
+
+### OS Virtualization: 
+VirtualBox allows you to create virtual machines, each of which acts as a virtual computer with its own operating system (such as Windows, Linux, macOS, etc.).
+
+### Testing and Development: 
+It is widely used for testing software, applications, and operating system configurations without affecting your main system. Developers can also use virtual machines to develop and test software in different environments.
+
+### Security and Isolation: 
+Virtual machines provide a level of isolation, meaning that if something goes wrong in a virtual machine, it does not impact your host system. This can be useful for potentially risky tasks or for isolating work environments.
+
+Compatibility and Migration: 
+You can run operating systems that are incompatible with your physical hardware, or migrate virtual machines from one computer to another.
+
+### Running Multiple Systems: 
+VirtualBox allows you to run multiple operating systems simultaneously on a single physical machine.
+
+In summary, VirtualBox is a virtualization tool that enables you to create and manage virtual machines on your computer. It is used for a variety of purposes, including development, testing, isolating environments, enhancing security, and running multiple operating systems on a single machine.
+
+
+# Vagrant : [Download](https://www.vagrantup.com/)
+
+Vagrant is software that allows developers to create and manage virtual development environments automatically. In simple terms, Vagrant simplifies the setup and management of development environments by creating ready-to-use virtual machines for software development.
+
+Here's a simplified explanation of what Vagrant is used for:
+
+### Development Environment Creation: 
+Vagrant enables developers to define development environment configurations in files and then create these environments using virtual machines.
+
+### Reproducibility: 
+It ensures that all members of the development team have identical development environments, facilitating collaboration and reducing issues related to environment differences.
+
+### Automated Management: 
+Vagrant automates the configuration of environments, allowing you to create and destroy environments quickly and consistently.
+
+### Different Operating Systems: 
+It supports creating environments with different operating systems, allowing you to work on projects that require different platforms.
+
+### Integration with Virtualization: 
+Vagrant typically integrates with virtualization software like VirtualBox or VMware to create and manage virtual machines.
+
+### Dependency Management: 
+It can handle software and tool dependencies specific to a project, ensuring that environments are configured correctly for each project.
+
+In summary, Vagrant is a tool that simplifies the creation, management, and sharing of virtual development environments. It is commonly used by developers to ensure that their projects work consistently across different machines and to automate the setup of development environments tailored to their needs.
+
+
+# DrawIO : [Download](https://www.drawio.com/)
+
+It is a tool that allows users to create diagrams, charts, and drawings to visualize concepts, processes, data, and ideas.
+
+### Creating Diagrams: 
+This tool allows you to create a wide variety of diagrams, including organizational charts, flowcharts, network diagrams, UML diagrams, concept maps, and many others.
+
+### Visualizing Ideas: 
+It facilitates the visual representation of information, which is useful for explaining concepts, plans, structures, or relationships in a clear and understandable manner.
+
+### Collaboration: 
+Diagrams.net can be used for real-time collaborative work on diagrams, promoting collaboration among team members or remote users.
+
+Integration: 
+It can be integrated with other productivity tools, such as Google Drive, Dropbox, and GitHub, for more efficient management of diagram files.
+
+### Customization: 
+The tool offers various customization features, including the ability to change colors, shapes, and styles to create diagrams tailored to your specific needs.
+
+### Online Storage: 
+Diagrams.net provides online storage for your creations, making it easy to access and share your diagrams from any Internet-connected device.
+
+In summary, Draw.io (diagrams.net) is a versatile online diagram creation tool that allows users to visualize concepts, processes, and data in the form of clear and informative diagrams. It is widely used in business, education, and other fields where visualizing information is essential.
