@@ -7,3 +7,31 @@ In simple terms, Flowgorithm allows you to draw flowcharts to organize your idea
 In summary, Flowgorithm is a tool that simplifies the design and visualization of algorithms, making it a valuable choice for computer science students, beginner programmers, and anyone who wants to plan logical processes in a clear and understandable way.
 
 
+# Visual Studio Code : [Download](https://code.visualstudio.com/)
+
+Visual Studio Code, often abbreviated as VS Code, is software that serves as a source code editor. It is a highly popular tool among software developers and programmers. It provides a lightweight and flexible development environment that simplifies the writing, editing, and management of computer code.
+
+In simple terms, Visual Studio Code allows you to create, edit, and organize source code files for computer projects. It offers many useful features for programmers, such as syntax highlighting (highlighting keywords and code structures), auto-completion, error detection, integration with version control tools (like Git), and a variety of extensions to customize the development environment to your needs.
+
+Furthermore, Visual Studio Code supports numerous programming languages, making it versatile for a wide range of software development projects, whether it's for creating websites, mobile applications, desktop software, or other types of software.
+
+In summary, Visual Studio Code is a widely used computer code editor that simplifies the creation and management of source code, making it an essential tool for developers and programmers working on various computer projects.
+
+
+Node JS : [Downlad](https://nodejs.org/fr) version 18.18.0
+
+Node.js is software that allows for the execution of server-side JavaScript code. In simple terms, it enables developers to use JavaScript to create server-side applications and services, rather than being limited to running JavaScript in a web browser.
+
+Here's a simplified explanation of what Node.js is used for:
+
+Web Server: Node.js is often used to create web servers. It enables the development of server-side web applications, handling client requests (web browsers), and delivering dynamic responses.
+
+Network Applications: Node.js is well-suited for real-time network applications, such as online chat rooms, multiplayer games, and streaming applications.
+
+Automation: It can be used for automating repetitive tasks or creating command-line scripts.
+
+Backend Applications: It's commonly used as the backend (server-side) for web and mobile applications, providing features like database management and user handling.
+
+Real-time Events: Node.js excels in handling real-time events, making it ideal for applications that require instant communication between the server and the client.
+
+In summary, Node.js is a versatile server-side JavaScript runtime environment that enables developers to create a variety of applications and services, particularly those requiring real-time communication. It has become highly popular in modern web development and is used by many companies to build interactive and efficient web applications.
